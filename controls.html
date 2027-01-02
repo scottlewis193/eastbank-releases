@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controls · Eastbank wiki</title>
+<meta name="description" content="Every key and controller button, on foot, at the wheel, on the map and in panels.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23a8282b' d='M1 2h14l-3 12H1z'/%3E%3Cpath fill='%23fff' d='M4 4h6v1.6H6v1.6h3.4v1.6H6v1.6h4V12H4z'/%3E%3C/svg%3E">
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="wiki.js"></script>
+</head>
+<body class="read">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="index.html">Eastbank wiki</a>
+<div class="search" role="search">
+<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+<input id="search" type="search" placeholder="Search the wiki" aria-label="Search the wiki" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+<div id="results" role="listbox" aria-label="Search results" hidden></div>
+</div>
+<button id="theme" type="button">Dark</button>
+</header>
+<div class="frame">
+<details class="pages">
+<summary>All pages</summary>
+<nav aria-label="Pages"><h2>Start here</h2><ul><li><a href="getting-started.html">Getting started</a></li><li><a href="controls.html" aria-current=page>Controls</a></li><li><a href="getting-around.html">Getting around</a></li><li><a href="bus-and-train.html">Buses and trains</a></li></ul><h2>The town</h2><ul><li><a href="town.html">The town and its districts</a></li><li><a href="town-day.html">The town day</a></li><li><a href="residents.html">Residents</a></li></ul><h2>Money and work</h2><ul><li><a href="jobs.html">Jobs and money</a></li><li><a href="contributions.html">What you give the town</a></li><li><a href="companies.html">Running a company</a></li><li><a href="shops.html">Shops and prices</a></li><li><a href="exchange.html">The exchange</a></li></ul><h2>Home and belongings</h2><ul><li><a href="homes.html">Homes</a></li><li><a href="inventory.html">Inventory and clothes</a></li></ul><h2>Cars</h2><ul><li><a href="driving.html">Driving</a></li><li><a href="cars.html">The cars</a></li><li><a href="owning-a-car.html">Owning a car</a></li><li><a href="tuning.html">Tuning</a></li></ul><h2>Racing</h2><ul><li><a href="racing.html">Racing</a></li><li><a href="circuit.html">The circuit</a></li><li><a href="drag-strip.html">The drag strip</a></li></ul><h2>People and pastimes</h2><ul><li><a href="friends.html">Friends, voice and emotes</a></li><li><a href="things-to-do.html">Things to do</a></li><li><a href="awards.html">F1 season awards</a></li></ul><h2>The game itself</h2><ul><li><a href="settings.html">Pictures and settings</a></li><li><a href="problems.html">Problems and known limits</a></li><li><a href="versions.html">What changed</a></li></ul></nav>
+</details>
+<main id="main" tabindex="-1">
+<h1 class="piece">Controls</h1>
+<div class="sheet">
+<p class="lead">Every key and controller button, on foot, at the wheel, on the map and in panels.</p>
+<p>To stop playing, press <kbd>Esc</kbd> and choose <strong>Quit the game</strong> twice. The start screen has <strong>Quit</strong> too.</p>
+<h2 id="on-foot">On foot<a class="anchor" href="#on-foot" aria-label="Link to On foot">#</a></h2>
+<div class="table" role="region" aria-label="To, Key" tabindex="0"><table><thead><tr><th scope="col">To</th><th scope="col">Key</th></tr></thead>
+<tbody><tr><th scope="row">Walk</th><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, or the arrow keys</td></tr>
+<tr><th scope="row">Dodge</th><td><kbd>A</kbd>, <kbd>S</kbd> or <kbd>D</kbd>, pressed twice quickly</td></tr>
+<tr><th scope="row">Look round</th><td>Move the mouse</td></tr>
+<tr><th scope="row">Run, held while walking</th><td><kbd>Shift</kbd></td></tr>
+<tr><th scope="row">Jump, or climb what is in front of you</th><td><kbd>Space</kbd></td></tr>
+<tr><th scope="row">Do the action on screen</th><td><kbd>E</kbd></td></tr>
+<tr><th scope="row">Choose the next action, when there are several</th><td><kbd>R</kbd></td></tr>
+<tr><th scope="row">Change the camera</th><td><kbd>C</kbd></td></tr>
+<tr><th scope="row">Open your inventory</th><td><kbd>B</kbd></td></tr>
+<tr><th scope="row">Show everything on screen for a few seconds</th><td><kbd>Q</kbd></td></tr>
+<tr><th scope="row">Make the small map larger, or small again</th><td><kbd>N</kbd></td></tr>
+<tr><th scope="row">Free the mouse pointer while held</th><td><kbd>Alt</kbd></td></tr>
+<tr><th scope="row">Open the menu</th><td><kbd>Esc</kbd></td></tr>
+<tr><th scope="row">Open the town map</th><td><kbd>M</kbd></td></tr>
+<tr><th scope="row">Open Meet a friend</th><td><kbd>I</kbd></td></tr>
+<tr><th scope="row">Open emotes</th><td><kbd>F</kbd></td></tr>
+<tr><th scope="row">Write to people nearby</th><td><kbd>Enter</kbd></td></tr>
+<tr><th scope="row">Talk while held, once voice is on</th><td><kbd>V</kbd></td></tr>
+<tr><th scope="row">Report a problem</th><td><kbd>F8</kbd></td></tr>
+<tr><th scope="row">Show or hide the touch controls</th><td><kbd>F3</kbd></td></tr>
+</tbody></table></div>
+<p><kbd>C</kbd> on foot changes between looking over your shoulder and through your own eyes, indoors and out. The game remembers which you chose.</p>
+<p>Pressing <kbd>W</kbd> twice and holding it also runs. The action on screen changes with where you stand: open a door, talk, buy, get in.</p>
+<figure><img src="images/menu.jpg" alt="The menu, over the town." width="960" height="540" loading="lazy"><figcaption>The menu, over the town.</figcaption></figure>
+<h2 id="at-the-wheel">At the wheel<a class="anchor" href="#at-the-wheel" aria-label="Link to At the wheel">#</a></h2>
+<div class="table" role="region" aria-label="To, Key" tabindex="0"><table><thead><tr><th scope="col">To</th><th scope="col">Key</th></tr></thead>
+<tbody><tr><th scope="row">Accelerate</th><td><kbd>W</kbd> or <kbd>Up</kbd></td></tr>
+<tr><th scope="row">Brake, then reverse</th><td><kbd>S</kbd> or <kbd>Down</kbd></td></tr>
+<tr><th scope="row">Steer</th><td><kbd>A</kbd> and <kbd>D</kbd>, or <kbd>Left</kbd> and <kbd>Right</kbd></td></tr>
+<tr><th scope="row">Brake hard, without reversing</th><td><kbd>Space</kbd></td></tr>
+<tr><th scope="row">Left indicator</th><td><kbd>Z</kbd></td></tr>
+<tr><th scope="row">Hazard lights</th><td><kbd>H</kbd></td></tr>
+<tr><th scope="row">Headlights</th><td><kbd>L</kbd></td></tr>
+<tr><th scope="row">Right indicator</th><td><kbd>X</kbd></td></tr>
+<tr><th scope="row">Anti-lock brakes (ABS) on or off</th><td><kbd>1</kbd></td></tr>
+<tr><th scope="row">Traction control (TCS) on or off</th><td><kbd>2</kbd></td></tr>
+<tr><th scope="row">Stability control (ESC) on or off</th><td><kbd>3</kbd></td></tr>
+<tr><th scope="row">Read the car's sheet</th><td><kbd>G</kbd></td></tr>
+<tr><th scope="row">Get in or out</th><td><kbd>E</kbd></td></tr>
+<tr><th scope="row">Change the view</th><td><kbd>C</kbd></td></tr>
+</tbody></table></div>
+<p>You can also click the switches beside the speed. See <a href="driving.html">Driving</a> for what the assists do.</p>
+<h2 id="on-the-map">On the map<a class="anchor" href="#on-the-map" aria-label="Link to On the map">#</a></h2>
+<div class="table" role="region" aria-label="To, Key" tabindex="0"><table><thead><tr><th scope="col">To</th><th scope="col">Key</th></tr></thead>
+<tbody><tr><th scope="row">Zoom in</th><td><kbd>+</kbd></td></tr>
+<tr><th scope="row">Zoom out</th><td><kbd>−</kbd></td></tr>
+<tr><th scope="row">Show the whole town</th><td><kbd>0</kbd></td></tr>
+<tr><th scope="row">Move over the map</th><td>Drag it</td></tr>
+<tr><th scope="row">Zoom where you point</th><td>Mouse wheel</td></tr>
+<tr><th scope="row">Drop a pin</th><td>Click, or <kbd>Enter</kbd> for the middle of the map</td></tr>
+<tr><th scope="row">Set the waypoint at once</th><td>Right button, or a double click</td></tr>
+</tbody></table></div>
+<h2 id="with-a-controller">With a controller<a class="anchor" href="#with-a-controller" aria-label="Link to With a controller">#</a></h2>
+<div class="table" role="region" aria-label="To, Controller" tabindex="0"><table><thead><tr><th scope="col">To</th><th scope="col">Controller</th></tr></thead>
+<tbody><tr><th scope="row">Walk, or steer</th><td>Left stick</td></tr>
+<tr><th scope="row">Run</th><td>Left stick, pressed in</td></tr>
+<tr><th scope="row">Look round</th><td>Right stick</td></tr>
+<tr><th scope="row">Accelerate</th><td>Right trigger</td></tr>
+<tr><th scope="row">Brake, then reverse</th><td>Left trigger</td></tr>
+<tr><th scope="row">Choose an action</th><td>D-pad up and down; the bumpers when driving</td></tr>
+<tr><th scope="row">Close a panel</th><td>B</td></tr>
+<tr><th scope="row">Jump or climb, or brake hard when driving</th><td>A</td></tr>
+<tr><th scope="row">Do the action on screen</th><td>X</td></tr>
+<tr><th scope="row">Change the camera</th><td>Y</td></tr>
+<tr><th scope="row">Open the menu</th><td>Start</td></tr>
+<tr><th scope="row">Open the town map</th><td>Back</td></tr>
+<tr><th scope="row">Open your inventory</th><td>Left bumper</td></tr>
+<tr><th scope="row">Show everything on screen for a few seconds</th><td>Right stick, pressed in</td></tr>
+<tr><th scope="row">Left indicator, when driving</th><td>D-pad left</td></tr>
+<tr><th scope="row">Right indicator, when driving</th><td>D-pad right</td></tr>
+<tr><th scope="row">Hazard lights, when driving</th><td>D-pad down</td></tr>
+<tr><th scope="row">Headlights, when driving</th><td>D-pad up</td></tr>
+</tbody></table></div>
+<p>Prompts on screen change to controller buttons once you use one.</p>
+<h2 id="in-panels">In panels<a class="anchor" href="#in-panels" aria-label="Link to In panels">#</a></h2>
+<ul><li><kbd>Esc</kbd> or B closes a panel.</li><li><kbd>Tab</kbd>, the arrow keys or the D-pad move between choices. <kbd>Enter</kbd> or A chooses.</li><li><kbd>F8</kbd> reports a problem with whatever panel is open.</li><li><kbd>Page Up</kbd> and <kbd>Page Down</kbd> scroll a long card.</li><li>At a desk with tabs, <kbd>Q</kbd> and <kbd>R</kbd> or the bumpers change the tab.</li><li><kbd>R</kbd> or X turns the thing you are placing in the <a href="inventory.html">inventory</a> or <a href="homes.html">your home</a>.</li></ul>
+<h2 id="by-touch">By touch<a class="anchor" href="#by-touch" aria-label="Link to By touch">#</a></h2>
+<p><kbd>F3</kbd> shows movement buttons on screen for a touch screen, and hides them again.</p>
+</div>
+</main>
+<aside class="toc"><h2>On this page</h2><ul><li><a href="#on-foot">On foot</a></li><li><a href="#at-the-wheel">At the wheel</a></li><li><a href="#on-the-map">On the map</a></li><li><a href="#with-a-controller">With a controller</a></li><li><a href="#in-panels">In panels</a></li><li><a href="#by-touch">By touch</a></li></ul></aside>
+</div>
+</body>
+</html>
